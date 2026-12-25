@@ -1,4 +1,21 @@
-# ECE 382V Root Causes of NOD Tests
+# Root Causes of Non-Order-Dependent Flaky Tests
+
+**UT Austin · Fall 2023 · Software reliability research**
+
+An empirical classification study of non-order-dependent (NOD) flaky tests, using tests in iDoFT as the starting point. The original report groups failure causes into network dependencies, concurrency, asynchronous timing and other or unspecified causes.
+
+## What to read
+
+- [NOD_Test_Information.md](NOD_Test_Information.md) — supporting test information and observations.
+- Original research notes below — definitions, illustrative Java examples and sampling methodology.
+
+The repository is a research report, not a runnable test-detection product. Example snippets illustrate failure modes rather than being a validated regression suite. The original report was prepared for ECE 382V under Dr. August Shi.
+
+**Original repository:** [bayush11/ECE-382V](https://github.com/bayush11/ECE-382V).
+
+---
+
+## Original research report
 
 # Backaground and Context
 
